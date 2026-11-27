@@ -7,6 +7,8 @@ com a paleta das artes do Instagram: creme, blush, terracota, caramelo, vinho es
 
 HTML/CSS/JS estático + GSAP/ScrollTrigger + Lenis (CDN). Preview local: `.claude/launch.json` → "gabriela-coelho" (porta 5198).
 
+No ar (GitHub Pages, branch `main`): https://guleite.github.io/gabriela-coelho/ — cada push na `main` publica de novo.
+
 ## Funções
 - Todos os botões de contato (topo, hero, cards de serviço, rodapé, botão flutuante) abrem o formulário qualificador em 6 etapas:
   serviço · tipo de imóvel · ambientes · fase do imóvel · prazo · nome/WhatsApp/bairro + presencial/online + LGPD.
